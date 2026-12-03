@@ -1,0 +1,8 @@
+sprof
+*.o
+examples/hot
+examples/threads
+examples/server
+tests/out/
+*.folded
+report.txt
